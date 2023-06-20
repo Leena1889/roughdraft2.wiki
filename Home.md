@@ -5,7 +5,7 @@
     <title>shaunasmobilenotaryllc</title>
     <style>
       body {
-        background-image: linear-gradient(to top, #000000 0%, #f0aee8 75%);
+        background-image: linear-gradient(to top, #ed8c6c 0%, #e771d9 75%);
         color: #fff;
         width: 50%;
         margin: 60px auto;
@@ -42,7 +42,7 @@
       }
 
       .contact-platform {
-        color: #ffffff;
+        color: #080808;
       }
       .info-heading {
         font-weight: bold;
@@ -65,25 +65,45 @@
       Hello there! My name is Shauna and I own and operate Shauna's Mobile
       Notary, LLC. I am located in Marion county, however, I am willing to
       travel within reason to surrounding counties unless you are over 40 miles
-      away. My travel fees range from $15 to $45 depending on the distance. If
-      you need multiple signatures, I do offer discounts and I often run holiday
-      discounts. Seniors, 55+ get $10 off every Tuesday. If you refer someone,
-      please inform me, and you will receive $10 off of your next service! I am
-      certified with $30,000 in E&O insurane and I have a certified background
-      check through the NNA (National Notary Association).
+      away. My travel fees range from $10 to $45 depending on the distance. The
+      Service areas include, all of Marion county, and part of Citrus, Lake, and
+      Sumter counties.
+      <br />
+
+      If you need multiple signatures, I do offer discounts and I often run
+      holiday discounts. Currently, I do not charge emergency or after hours
+      fees. If you refer someone, please inform me, and you will receive $10 off
+      of your next service! I am certified with $30,000 in E&O insurance and I
+      have a certified background check through the National Notary association.
     </p>
     <img
-      src="https://scontent-mia3-1.xx.fbcdn.net/v/t39.30808-6/344550100_3520494361557034_6319552978178483439_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=09cbfe&_nc_ohc=3DLAax4WZq0AX86IOAI&_nc_ht=scontent-mia3-1.xx&oh=00_AfBaDOcDkbR4kE5jiDBCJzJU71yU4kxSe-hv9XOZRTlWWA&oe=64682591"
-      width="300" />
-    <br />https://gist.github.com/2d52379215b9361eff29bc465fc583ee.git
+      src="https://s3-media0.fl.yelpcdn.com/bphoto/8XcQNL4NO6RTDl69TybryA/o.jpg"
+      alt="Image description"
+      width="400" />
+
     <ul>
-      &#10023;Services offered
-      <br />
-      <br />
-      <br />
+      &#10023;Notary Public Services
+      <li>Acknowledgements</li>
       <li>Affidavits</li>
-      <li>RON- Remote Online Notarizations</li>
+      <li>Oaths/ Affirmations</li>
+      <li>Promissory Notes</li>
+      <li>Safe Deposit Box Witness</li>
+      <li>School Forms</li>
+      <li>Solemnizations</li>
       <li>Wills and Trusts</li>
+    </ul>
+    <br />
+    <br />
+    <ul>
+      &#10023;Signing Agent Services
+      <li>Administrative Paperwork</li>
+      <li>Bill of Sale</li>
+      <li>Directives</li>
+      <li>Divorces</li>
+      <li>Execution of Wills and Trusts</li>
+      <li>Mortgages</li>
+      <li>Power of Attorney</li>
+      <li>Real Estate Closings</li>
     </ul>
     <div class="contact-details">
       <span class="contact-platform">Email:</span>
@@ -93,5 +113,26 @@
       <span class="contact-platform">Call or Text:</span>
       (352)575-6930
     </div>
+    <a
+      href="https://www.nationalnotary.org/knowledge-center/signing-agent-resources"
+      target="_blank"
+      ><img
+        src="https://www.nationalnotary.org/Image%20Library/NNA/membership%
+20images/nsa_member_badge.png"
+        alt="Certified Notary Signing Agent"
+        width="100"
+        height="100"
+        title="Certified Notary Signing Agent"
+    /></a>
+    <a
+      href="https://www.nationalnotary.org/knowledge-center/signing-agent-resources"
+      target="_blank"
+      ><img
+        src="https://www.nationalnotary.org/Image Library/NNA/Membership images/nsa-trained-badge.png"
+        alt="Trained Notary Signing Agent"
+        width="100"
+        height="100"
+        title="Trained Notary Signing Agent"
+    /></a>
   </body>
 </html>
